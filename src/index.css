@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0a0a14;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.equalizer-bar {
+  width: 4px;
+  background: linear-gradient(to top, #ff00ff, #9d00ff);
+  border-radius: 2px;
+  margin: 0 2px;
+  display: inline-block;
+  animation: equalizer 1.5s infinite ease-in-out;
+}
+
+.equalizer-bar:nth-child(2) {
+  animation-delay: 0.2s;
+  height: 20px;
+}
+
+.equalizer-bar:nth-child(3) {
+  animation-delay: 0.4s;
+  height: 30px;
+}
+
+.equalizer-bar:nth-child(4) {
+  animation-delay: 0.6s;
+  height: 40px;
+}
+
+.equalizer-bar:nth-child(5) {
+  animation-delay: 0.8s;
+  height: 30px;
+}
+
+.equalizer-bar:nth-child(6) {
+  animation-delay: 1.0s;
+  height: 20px;
+}
+
+@keyframes equalizer {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(0.5); }
+}
+
+.neon-button {
+  transition: all 0.3s ease;
+  border-radius: 50px;
+  position: relative;
+  overflow: hidden;
+}
+
+.neon-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px currentColor;
+}
+
+.neon-input {
+  background-color: rgba(18, 18, 32, 0.7);
+  border: 1px solid #252540;
+  transition: all 0.3s ease;
+}
+
+.neon-input:focus {
+  outline: none;
+  border-color: #ff00ff;
+  box-shadow: 0 0 10px rgba(255, 0, 255, 0.5);
+}
+
+.glow-text {
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #9d00ff, 0 0 20px #9d00ff;
+}
+
+.glow-text-pink {
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #ff00ff, 0 0 20px #ff00ff;
+}
+
+.glow-text-blue {
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #00ffff, 0 0 20px #00ffff;
+}
+
+.glow-text-purple {
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #9d00ff, 0 0 20px #9d00ff;
+}
